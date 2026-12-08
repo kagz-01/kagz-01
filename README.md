@@ -24,8 +24,6 @@
 `Python` `TypeScript/Javascript` `Bash` `Solidity` `Deno Fresh` `Tanstack` 
 `Prometheus` `Grafana` `ELK Stack` `ArgoCD` `OPA`
 
----
-
 ### Reach Me
 
 - 📬 kagunyaken12@gmail.com  
